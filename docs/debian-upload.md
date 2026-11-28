@@ -117,3 +117,34 @@ against the `sponsorship-requests` pseudo-package.
 2. On `debian/latest`, merge the tag: `git merge vX.Y.Z`
 3. Add a `debian/changelog` entry for `X.Y.Z-1` that names `unstable`.
 4. Push `debian/latest`, then run the workflow.
+
+## A fixed upload of the same version
+
+Use this procedure when a version is in NEW and needs a fix before the archive
+accepts it. An example is a fix of `debian/copyright` after the review of the
+DFSG team. Keep the version and its one changelog entry, which closes the ITP,
+until the archive has the package.
+
+1. Fix the files in `debian/` on `debian/latest`.
+2. Add a line for each fix to the top entry of `debian/changelog`. Do not
+   change the version.
+3. Push `debian/latest`, then run the workflow with no upload.
+4. Reject the upload in NEW on its review page,
+   <https://dfsg-new-queue.debian.org/reviews/cpmemu>. This step needs a Salsa
+   login.
+5. Wait until <https://ftp-master.debian.org/new.822> has no `Source: cpmemu`
+   paragraph.
+6. Run the workflow with the upload.
+7. Tell the sponsor that mentors.debian.net has the fixed package.
+
+The DFSG team FAQ, <https://dfsg-new-queue.debian.org/docs/FAQ>, says this:
+the changelog is the best place to tell the reviewer what changed.
+
+Do step 6 only after step 5. Every 10 minutes, mentors.debian.net reads
+`new.822`. It deletes each upload of a package that NEW has at the same version
+or a higher version. Thus an upload before step 5 is gone in 10 minutes.
+debexpo, the software of mentors.debian.net, does this in
+`remove_uploaded_packages` in `debexpo/packages/tasks.py`.
+
+mentors.debian.net accepts the same version again. It refuses a version only
+if the Debian archive has the same version or a higher version.

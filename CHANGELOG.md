@@ -24,6 +24,13 @@ that README to Cringle and Bartholomew under GPL-2+. The `debian/copyright`
 fixes for the README, for Mike Douglas and for the tnylpo path are on
 `debian/latest` (commit 3eac046), and need no new upstream release.
 
+**`docs/debian-upload.md` gives the steps for a fixed upload of the same
+version.** While NEW has a version, mentors.debian.net deletes each upload of
+the package at that version or a lower one, every 10 minutes. So the upload
+in NEW must be rejected, and ftp-master's `new.822` must no longer list
+cpmemu, before the workflow uploads the fix. The DFSG team's FAQ asks for the
+fixes in the changelog, so the same entry lists them.
+
 ## [4.16.1] - 2026-11-28
 
 **A workflow builds, signs and uploads the Debian source package.**
