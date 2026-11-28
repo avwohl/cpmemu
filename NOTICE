@@ -30,8 +30,8 @@ Files:     src/qkz80.cc (the DAA instruction)
            docs/archive/TNYLPO_ANALYSIS.md, docs/archive/FLAG_DEBUG_PROGRESS.md
            and docs/archive/FLAG_DEBUG_STATUS.md, old notes that quote
            parts of that code
-Origin:    tnylpo by Georg Brein, src/cpu.c (inst_daa, add8, sub8, add16,
-           sub16), https://gitlab.com/gbrein/tnylpo
+Origin:    tnylpo by Georg Brein, cpu.c (inst_daa, add8, sub8, add16, sub16),
+           https://gitlab.com/gbrein/tnylpo
 License:   BSD 3-Clause, as follows.
 
   Copyright (c) 2019 Georg Brein. All rights reserved.
@@ -71,13 +71,18 @@ Files:     tests/8080/8080exm.mac, 8080exer.mac, 8080pre.mac, the .prn
 Origin:    Frank D. Cringle's Z80 instruction exerciser (zexlax.z80) and
            preliminary tests (prelim.z80).  Ian Bartholomew changed the
            exerciser to exercise an 8080 in February 2009 (8080exm, 8080exer).
-           The copies here come from https://github.com/superzazu/8080
+           Mike Douglas changed 8080exm in May 2013: it holds the CRCs of a
+           correct 8080, and it shows the CRC when a test passes.  The copies
+           here come from https://github.com/superzazu/8080
            (tests/8080/README.md).
 License:   GNU General Public License, version 2 or (at your option) any
            later version.  Copyright (C) 1994 Frank D. Cringle.  The notice
-           is in the header of each .mac file.  These files are test programs
+           is in the header of each .mac file.  The changes of Ian
+           Bartholomew and Mike Douglas have no notice of their own; their
+           notes are in the same headers.  These files are test programs
            that run under the emulator; nothing from them is in the cpmemu
-           program.
+           program.  tests/8080/README.md is not one of these files: it is
+           part of cpmemu.
 
 
 3. The Z80 instruction exercisers zexdoc and zexall (test programs only)

@@ -10,6 +10,20 @@ counter-examples and the things that were deliberately *not* done. This file
 summarises and points; `git log` is the detail. Open work is in
 [`todo.txt`](todo.txt).
 
+## [Unreleased]
+
+**NOTICE names Mike Douglas and gives the correct tnylpo path.** The DFSG
+team's automated review of the Debian upload 4.16.1-1 found that
+`debian/copyright` did not name Mike Douglas. His May 2013 change note is in
+the headers of `tests/8080/8080exm.mac` and `8080exm.prn`, and NOTICE did not
+name him either. NOTICE also said that the tnylpo code came from `src/cpu.c`.
+tnylpo has `cpu.c` at the top of its repository. NOTICE now also says that
+`tests/8080/README.md` is part of cpmemu and is not one of the copied files.
+The review found that the `tests/8080/*` stanza of `debian/copyright` gave
+that README to Cringle and Bartholomew under GPL-2+. The `debian/copyright`
+fixes for the README, for Mike Douglas and for the tnylpo path are on
+`debian/latest` (commit 3eac046), and need no new upstream release.
+
 ## [4.16.1] - 2026-11-28
 
 **A workflow builds, signs and uploads the Debian source package.**
