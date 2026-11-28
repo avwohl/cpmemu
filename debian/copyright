@@ -24,8 +24,8 @@ License: GPL-3+ and BSD-3-clause
 Comment:
  The DAA instruction in src/qkz80.cc, and add8_bitwise, sub8_bitwise,
  add16_bitwise and sub16_bitwise in src/qkz80_reg_set.cc, are adapted from
- src/cpu.c of tnylpo by Georg Brein (https://gitlab.com/gbrein/tnylpo),
- under the BSD 3-Clause license.  The rest of each source file is GPL-3+.
+ cpu.c of tnylpo by Georg Brein (https://gitlab.com/gbrein/tnylpo), under
+ the BSD 3-Clause license.  The rest of each source file is GPL-3+.
  The three notes in docs/archive quote parts of that code.  NOTICE in the
  upstream tree lists the same files.
 
@@ -39,9 +39,35 @@ Comment:
  to exercise an 8080 by Ian Bartholomew in February 2009, as copied from
  https://github.com/superzazu/8080 (cpu_tests).  The headers of the .mac files
  carry Cringle's copyright notice and name Bartholomew as the author of the
- changes; Bartholomew's changes carry no separate notice.  These are test
- programs that run under the emulator.  The .com files are copied, not built
- here; the .prn files are their Microsoft MACRO-80 3.44 listings.
+ changes; Bartholomew's changes carry no separate notice.  8080exm has one
+ more change, by Mike Douglas: see the next stanza.  These are test programs
+ that run under the emulator.  The .com files are copied, not built here; the
+ .prn files are their Microsoft MACRO-80 3.44 listings.
+
+Files:
+ tests/8080/8080exm.com
+ tests/8080/8080exm.mac
+ tests/8080/8080exm.prn
+Copyright:
+ 1994 Frank D. Cringle
+ 2009 Ian Bartholomew
+ 2013 Mike Douglas
+License: GPL-2+
+Comment:
+ Mike Douglas changed 8080exm in May 2013.  It holds the CRCs that the
+ 8080/8085 CPU Exerciser web site (http://www.idb.me.uk/sunhillow/8080.html)
+ gives for a correct 8080, and it shows the CRC when a test passes.  His note
+ is in the headers of 8080exm.mac and 8080exm.prn.  8080exm.com, the program
+ assembled from that source, has the change too.  His change carries no
+ separate notice or licence: it is a change to a GPL-2+ file, under the terms
+ of that file.
+
+Files: tests/8080/README.md
+Copyright: 2025-2026 Aaron Wohl
+License: GPL-3+
+Comment:
+ The upstream author's notes on the test programs in tests/8080.  This file
+ is not one of the copied files.
 
 Files:
  tests/zexdoc.com
