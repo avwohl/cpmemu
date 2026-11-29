@@ -125,20 +125,26 @@ accepts it. An example is a fix of `debian/copyright` after the review of the
 DFSG team. Keep the version and its one changelog entry, which closes the ITP,
 until the archive has the package.
 
-1. Fix the files in `debian/` on `debian/latest`.
-2. Add a line for each fix to the top entry of `debian/changelog`. Do not
-   change the version.
+1. Fix the files in `debian/` on `debian/latest`. Change only the files that
+   the review or the sponsor names.
+2. In `debian/changelog`, change only the date of the top entry. Do not change
+   the version or the text.
 3. Push `debian/latest`, then run the workflow with no upload.
-4. Reject the upload in NEW on its review page,
-   <https://dfsg-new-queue.debian.org/reviews/cpmemu>. This step needs a Salsa
-   login.
+4. Make sure that someone rejects the upload in NEW. The sponsor can reject
+   the upload. You can reject the upload on its review page,
+   <https://dfsg-new-queue.debian.org/reviews/cpmemu>, but that needs a Salsa
+   account.
 5. Wait until <https://ftp-master.debian.org/new.822> has no `Source: cpmemu`
    paragraph.
 6. Run the workflow with the upload.
-7. Tell the sponsor that mentors.debian.net has the fixed package.
+7. On the RFS bug, remove the `moreinfo` tag, and tell the sponsor what
+   changed.
 
-The DFSG team FAQ, <https://dfsg-new-queue.debian.org/docs/FAQ>, says this:
-the changelog is the best place to tell the reviewer what changed.
+The sponsor, Tobias Frost, asked for steps 2 and 7 on bug #1155325 on
+2026-11-29. The DFSG team FAQ, <https://dfsg-new-queue.debian.org/docs/FAQ>,
+says that the changelog is the best place to tell the reviewer what changed.
+The sponsor uploads the package, so do what the sponsor asks. A new Salsa
+account can wait some days for approval.
 
 Do step 6 only after step 5. Every 10 minutes, mentors.debian.net reads
 `new.822`. It deletes each upload of a package that NEW has at the same version

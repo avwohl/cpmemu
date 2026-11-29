@@ -28,8 +28,10 @@ fixes for the README, for Mike Douglas and for the tnylpo path are on
 version.** While NEW has a version, mentors.debian.net deletes each upload of
 the package at that version or a lower one, every 10 minutes. So the upload
 in NEW must be rejected, and ftp-master's `new.822` must no longer list
-cpmemu, before the workflow uploads the fix. The DFSG team's FAQ asks for the
-fixes in the changelog, so the same entry lists them.
+cpmemu, before the workflow uploads the fix. The sponsor asked that the
+changelog keep its one entry with only a new date, and that the re-upload
+change only `debian/copyright`. The RFS bug, not the changelog, says what
+changed.
 
 ## [4.16.1] - 2026-11-28
 
