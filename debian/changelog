@@ -1,13 +1,5 @@
 cpmemu (4.16.1-1) unstable; urgency=medium
 
   * Initial release. (Closes: #1155310)
-  * Fixes for the DFSG review of the first upload of 4.16.1-1 to NEW:
-    - debian/copyright: give tests/8080/README.md its own stanza. It is
-      upstream text under GPL-3+, not a copied file under GPL-2+.
-    - debian/copyright: name Mike Douglas for his 2013 change to
-      tests/8080/8080exm.com, 8080exm.mac and 8080exm.prn.
-    - debian/copyright: tnylpo has cpu.c at the top of its tree, not in src/.
-    - Add debian/lrc.config, so that licenserecon does not check NOTICE.
-      NOTICE gives the licence text of tnylpo, but is GPL-3+ itself.
 
- -- Aaron Wohl <xdeb@awohl.com>  Sat, 28 Nov 2026 16:26:45 -0500
+ -- Aaron Wohl <xdeb@awohl.com>  Sun, 29 Nov 2026 04:45:43 -0500
